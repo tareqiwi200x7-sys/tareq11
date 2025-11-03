@@ -1,0 +1,5 @@
+{
+  "name": "Cloud Game",
+  "description": "An interactive game where users can answer questions hidden in clouds. It includes a control panel for adding and managing questions, which are saved locally.",
+  "requestFramePermissions": []
+}
